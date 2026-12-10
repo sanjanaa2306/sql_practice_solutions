@@ -1,7 +1,3 @@
--- SQL Practice Solutions
--- Practice script covering common SQL concepts.
--- Example schema: EMPLOYEE and DEPARTMENT
-
 -- 1. Create sample tables
 CREATE TABLE DEPARTMENT (
     dept_id INT PRIMARY KEY,
